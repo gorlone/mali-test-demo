@@ -46,7 +46,7 @@ def load_allowed_users():
 def save_allowed_users(user_list):
     """将最新的名单保存回本地 JSON 文件"""
     with open(USER_DB_FILE, "w", encoding="utf-8") as f:
-        json.dump({"users": user_list}, f, ensure_ascii=False, indent=4)
+        json.dump({"users":xss}, f, ensure_ascii=False, indent=4)
 
 # 核心：将名单存入 Streamlit 的 session_state 以便全局同步
 if "allowed_users_list" not in st.session_state:
