@@ -41,7 +41,7 @@ def load_allowed_users():
             data = json.load(f)
             return data.get("users", [])
     except Exception:
-        return ["章鱼哥是"]
+        return ["章鱼哥是xxxxxx"]
 
 def save_allowed_users(user_list):
     """将最新的名单保存回本地 JSON 文件"""
